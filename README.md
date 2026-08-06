@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://PaiDii.github.io/kags-project-page/"><img src="https://img.shields.io/badge/Project_Page-Website-4C8BF5?style=plastic&logo=googlechrome&logoColor=white" alt="Project Page"></a>
   &nbsp;&nbsp;
-  <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=plastic&logo=arxiv&logoColor=white" alt="arXiv Paper"></a>
+  <a href="https://github.com/PaiDii/KaGS"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=plastic&logo=arxiv&logoColor=white" alt="arXiv Paper"></a>
   &nbsp;&nbsp;
   <a href="https://github.com/PaiDii/KaGS"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=plastic&logo=github&logoColor=white" alt="GitHub Code"></a>
 </p>
