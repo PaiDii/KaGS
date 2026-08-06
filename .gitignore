@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Compiled CUDA/C++ artifacts
+**/build/
+**/dist/
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.ninja
+.ninja_*
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Environments and editors
+.venv/
+venv/
+env/
+.conda/
+.vscode/
+.idea/
+.DS_Store
+
+# Training outputs and datasets
+output/
+outputs/
+logs/
+checkpoints/
+wandb/
+data/
+datasets/
+*.pt
+*.pth
+*.ckpt
+
+# Temporary files
+*.tmp
+*.log
