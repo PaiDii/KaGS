@@ -613,7 +613,7 @@ class KaRFPipeline:
         if num_available == 0:
             raise RuntimeError("No training cameras are available for Stage 1.")
 
-        requested_views = int(getattr(self.args, "stage1_num_views", 3))
+        requested_views = int(getattr(self.args, "stage1_num_views", 1))
         num_views_to_select = max(1, min(requested_views, num_available))
         source_path = getattr(self.args, "source_path", "").lower()
 
@@ -4323,7 +4323,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--stage1_num_views",
         type=int,
-        default=3,
+        default=1,
         help="Number of distributed views manually annotated in Stages 1-2.",
     )
     parser.add_argument(
