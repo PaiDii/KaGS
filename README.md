@@ -4,12 +4,11 @@
 </div>
 
 <p align="center">
-  <a href="https://PaiDii.github.io/kags-project-page/">
-    <img src="https://img.shields.io/badge/Project-Page-blue?style=for-the-badge">
-  </a>
-  <a href="https://github.com/PaiDii/KaGS/">
-    <img src="https://img.shields.io/badge/arXiv-Paper-b31b1b?style=for-the-badge">
-  </a>
+  <a href="https://PaiDii.github.io/kags-project-page/"><img src="https://img.shields.io/badge/Project_Page-Website-4C8BF5?style=plastic&logo=googlechrome&logoColor=white" alt="Project Page"></a>
+  &nbsp;&nbsp;
+  <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=plastic&logo=arxiv&logoColor=white" alt="arXiv Paper"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/PaiDii/KaGS"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=plastic&logo=github&logoColor=white" alt="GitHub Code"></a>
 </p>
 
 <div align="center">
@@ -57,7 +56,7 @@ Download the datasets, style images, reference images, and pretrained models fro
 
 | Dataset                  | Download                                                                                                                              |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| NeRF Synthetic / Blender | [Baidu Disk]()                                              |
+| NeRF Synthetic / Blender | [Baidu Disk](https://pan.baidu.com/s/1gMdQ2rXxgY5nmR4hrhfZ9w?pwd=kqtq), code: `kqtq`                                             |
 | Mip-NeRF 360             | [Download](https://storage.googleapis.com/gresearch/refraw360/360_v2.zip) |
 | Processed LLFF           | [Baidu Disk](https://pan.baidu.com/s/1UlxyhpQ9kEVH2giNJbGgrw?pwd=bxaw), code: `bxaw`                                                                           |
 
